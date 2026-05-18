@@ -1,0 +1,21 @@
+# GHDL build artifacts
+*.cf
+*.o
+work-obj*.cf
+fft1024_tb
+
+# Waveforms
+*.vcd
+*.ghw
+*.fst
+
+# Vivado XSIM
+xsim.dir/
+*.jou
+*.log
+*.pb
+*.wdb
+
+# Python
+__pycache__/
+*.pyc
